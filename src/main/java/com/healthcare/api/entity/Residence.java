@@ -59,6 +59,7 @@ public class Residence {
     private Integer familyCount;
     private BigDecimal familyIncome;
 
+    @Column(unique = true)
     private String cpfResponsible;
 
     @ManyToOne

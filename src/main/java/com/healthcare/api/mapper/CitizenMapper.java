@@ -2,6 +2,7 @@ package com.healthcare.api.mapper;
 
 import com.healthcare.api.dto.CitizenCreateDTO;
 import com.healthcare.api.dto.CitizenResponseDTO;
+import com.healthcare.api.dto.CitizenUpdateDTO;
 import com.healthcare.api.entity.Citizen;
 import org.springframework.stereotype.Component;
 
@@ -57,5 +58,20 @@ public class CitizenMapper {
                         ? citizen.getFamilyResponsible().getId()
                         : null
         );
+    }
+
+    public void updateEntity(Citizen citizen, CitizenUpdateDTO dto) {
+        citizen.setName(dto.name());
+        citizen.setPhone(dto.phone());
+        citizen.setGender(dto.gender());
+        citizen.setEducationLevel(dto.educationLevel());
+        citizen.setRace(dto.race());
+
+        citizen.setDiabetes(dto.diabetes());
+        citizen.setSmoker(dto.smoker());
+        citizen.setAlcoholUse(dto.alcoholUse());
+        citizen.setHeartDisease(dto.heartDisease());
+        citizen.setPregnant(dto.pregnant());
+        citizen.setRespiratoryDisease(dto.respiratoryDisease());
     }
 }

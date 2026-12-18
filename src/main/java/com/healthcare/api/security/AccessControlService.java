@@ -6,7 +6,7 @@ import com.healthcare.api.entity.User;
 import com.healthcare.api.enums.Role;
 import org.springframework.stereotype.Service;
 
-import java.nio.file.AccessDeniedException;
+import org.springframework.security.access.AccessDeniedException;
 
 @Service
 public class AccessControlService {
